@@ -1,4 +1,4 @@
-# Astrolabio contropoetico
+# Astrolabio cronopoietico
 
 Una domanda, tre carte, un momento da vivere sotto il cielo.
 
